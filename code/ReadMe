@@ -1,0 +1,5 @@
+Battery_Parameters.m : matlab function holding all the info about the battery params
+HESS_ElectricalMdl.m : Latest baseline script, with battery modelled with soc based ocv
+HESS_step.m : wip
+hessmdl_baseline : v1 baseline script, constant 48v battery ocv
+HESS_Switching.m : wip model for observing impact of different switches, manual
